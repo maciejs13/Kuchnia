@@ -14,4 +14,10 @@
         android:text="Kuchnia Polska Wita!"
         android:textSize="20sp" />
 
+    <Button
+        android:id="@+id/navigateButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu Choice"/>
+
 </LinearLayout>
